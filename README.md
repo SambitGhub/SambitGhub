@@ -15,7 +15,7 @@
 </p>
 
 <div align="center" style="margin-top: 20px;">
-  <a href="https://drive.google.com/file/d/13fhhQG4FL9JnFIW3oZwbtJI0Yd4BzzF7/view?usp=drive_link" target="_blank">
+  <a href="" target="_blank">
     <img src="https://img.shields.io/badge/📄 View My Resume-4CAF50?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume">
   </a>
 </div>
@@ -23,4 +23,4 @@
 
 ## 🧑‍💻 About Me
 
-I am a Data Science student with mathematical background and a deep passion for AI, ML, and agentic systems.
+Data science student with a deep passion for learning and exploration. My background in mathematics and statistics helps me analyze data and solve complex problems, and I have a strong interest in probability and statistical modeling. I am developing skills in machine learning and optimization to build models and extract meaningful insights from data. Currently, I am exploring the world of finance, particularly the intersection of quantitative finance and machine learning, focusing on topics such as time series modeling and statistical and market data analysis.
